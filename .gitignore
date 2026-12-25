@@ -1,0 +1,16 @@
+.env
+*.env
+!.env.example
+config.json
+bot_data.db
+*.db
+*.log
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.vscode/
+.idea/
+AppData/data.json
+AppData/Toolkit/storedData.json
