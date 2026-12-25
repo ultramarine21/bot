@@ -1,0 +1,28 @@
+{
+  "imap_server": "imap.gmail.com",
+  "filter_domain": "exemplo.com",
+  "check_interval_minutes": 60,
+  "palavras_chave": ["pedido", "pagamento"],
+  "filtros": [
+    {
+      "nome": "Exemplo",
+      "dominio": "exemplo.com",
+      "palavras_chave": ["pedido", "pagamento"],
+      "emoji": "",
+      "cor": "azul"
+    }
+  ],
+  "mensagens_motivacionais": {
+    "ativo": false,
+    "vezes_por_dia": 1,
+    "horario_inicio": 8,
+    "horario_fim": 23
+  },
+  "anime_aleatorio": {
+    "ativo": false,
+    "vezes_por_dia": 3,
+    "horario_inicio": 8,
+    "horario_fim": 23
+  },
+  "cron_jobs": []
+}
